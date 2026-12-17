@@ -123,8 +123,7 @@ nav {
 
 /* Footer */
 footer {
-    background: #111;
-    color: white;
+    background:linear-gradient(135deg, #37514d, #7d886e);
     text-align: center;
     padding: 25px;
 }
