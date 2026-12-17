@@ -15,7 +15,7 @@ nav {
     position: fixed;
     width: 100%;
     top: 0;
-    background: rgba(0, 0, 0, 30);
+    background: rgba(255, 255, 255, 0.5);
     padding: 15px 50px;
     display: flex;
     justify-content: space-between;
@@ -73,7 +73,7 @@ nav {
 /* Button */
 .cta-btn {
     background: white;
-    color: #007cf0;
+    color: #FFC0CB;
     border: none;
     padding: 15px 35px;
     border-radius: 30px;
