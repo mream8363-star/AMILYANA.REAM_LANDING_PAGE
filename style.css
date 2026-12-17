@@ -51,7 +51,7 @@ nav {
 /* Hero */
 .hero {
     height: 100vh;
-    background: linear-gradient(135deg, #37514d, #7d88ge);
+    background: linear-gradient(135deg, #37514d, #7d886e);
     color: white;
     display: flex;
     justify-content: center;
